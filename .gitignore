@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+data/uploads/*
+data/vector_store/*
+!data/uploads/.gitkeep
+!data/vector_store/.gitkeep
